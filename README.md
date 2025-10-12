@@ -15,8 +15,8 @@ Features:
 Installation:
 1. Ensure Python 3.8+ is installed.
 2. Clone the repository or download the notebook:
-   git clone https://github.com/yourusername/pca-co2-analysis.git
-   cd pca-co2-analysis
+   git clone https://github.com/f-Ayuk/Formative2---Principle-Component-Analysis
+   cd Formative2---Principle-Component-Analysis
 3. Install required Python packages (preferably in a virtual environment):
    pip install -r requirements.txt
    # requirements.txt should include:
@@ -28,7 +28,7 @@ Installation:
 Usage:
 1. Open the Jupyter Notebook:
    jupyter notebook PCA_CO2_Emissions.ipynb
-2. Place your dataset (`african_data.csv`) in the same directory as the notebook.
+2. Place your dataset (`co2 Emission Africa.csv`) in the same directory as the notebook.
 3. Run all cells sequentially to:
    - Clean the data (handle missing and non-numeric values)
    - Standardize numeric features
@@ -60,4 +60,4 @@ Contributions are welcome! To contribute:
 5. Open a Pull Request
 
 License:
-This project is licensed under the MIT License. See the LICENSE file for details.
+This project is licensed under the African Leadership University.
